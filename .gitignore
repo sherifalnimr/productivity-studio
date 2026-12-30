@@ -1,0 +1,5 @@
+work/stage/
+work/cache/
+*.dmg
+.DS_Store
+work/pdf.tgz
